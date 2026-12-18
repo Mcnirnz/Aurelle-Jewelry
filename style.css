@@ -1,0 +1,665 @@
+
+/* =====================================
+   AURELLE JEWELRY - COMPLETE WEBSITE DESIGN
+   ===================================== */
+
+/* GENERAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FAF7F0;
+    color: #3B2F2F;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =====================================
+   HEADER AND NAVIGATION
+   ===================================== */
+
+header {
+    background: #FFFFFF;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: #C9A227;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #3B2F2F;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #3B2F2F;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #C9A227;
+}
+
+/* =====================================
+   HOME PAGE
+   ===================================== */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(rgba(59,47,47,0.65),
+                        rgba(59,47,47,0.65)),
+        url("images/jewelry.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-title {
+    color: #E8DCC8;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #FFFFFF;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #E8DCC8;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #FFFFFF;
+    margin-bottom: 25px;
+    max-width: 550px;
+}
+
+.btn {
+    display: inline-block;
+    background: #C9A227;
+    color: #FFFFFF;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #FFFFFF;
+    color: #3B2F2F;
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 2px solid #C9A227;
+    color: #C9A227;
+    padding: 11px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* HOME FEATURED SECTION */
+.section {
+    padding: 70px 8%;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-intro h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-intro p {
+    color: #725F4D;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px 15px 5px;
+    color: #3B2F2F;
+}
+
+.card p {
+    padding: 0 18px 20px;
+    color: #725F4D;
+}
+
+/* HOME PROMOTION */
+.promo {
+    background: #3B2F2F;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.promo h2 {
+    color: #E8DCC8;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.promo p {
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   ABOUT PAGE
+   ===================================== */
+
+.page-banner {
+    background: #E8DCC8;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.page-banner h1 {
+    font-size: 42px;
+    color: #3B2F2F;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #725F4D;
+}
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding: 70px 8%;
+}
+
+.about-image,
+.about-text {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+    color: #C9A227;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #725F4D;
+}
+
+.info-card {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    border-top: 4px solid #C9A227;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+.info-card h3 {
+    color: #C9A227;
+    margin-bottom: 10px;
+}
+
+/* =====================================
+   PRODUCTS PAGE
+   ===================================== */
+
+.products-banner {
+    background:
+        linear-gradient(rgba(59,47,47,0.65),
+                        rgba(59,47,47,0.65)),
+        url("images/jewelry.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 90px 20px;
+    color: white;
+}
+
+.products-banner h1 {
+    font-size: 45px;
+    color: #FFFFFF;
+    margin: 12px 0;
+}
+
+.products-banner p {
+    color: #E8DCC8;
+}
+
+.shop-section {
+    padding: 70px 7%;
+}
+
+.shop-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.shop-heading h2 {
+    font-size: 35px;
+    color: #3B2F2F;
+}
+
+.shop-heading p {
+    color: #725F4D;
+    margin-top: 10px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-item {
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(59,47,47,0.10);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.product-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 9px 22px rgba(59,47,47,0.16);
+}
+
+.product-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-category {
+    color: #B38B18;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    color: #3B2F2F;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.product-info p:not(.product-category) {
+    color: #725F4D;
+    font-size: 14px;
+    min-height: 48px;
+}
+
+.product-info h4 {
+    color: #C9A227;
+    font-size: 23px;
+    margin: 18px 0;
+}
+
+.product-button {
+    display: inline-block;
+    background: #C9A227;
+    color: #FFFFFF;
+    padding: 11px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.product-button:hover {
+    background: #3B2F2F;
+}
+
+.product-note {
+    text-align: center;
+    color: #725F4D;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 35px;
+}
+
+.product-promo {
+    background: #3B2F2F;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.product-promo h2 {
+    color: #E8DCC8;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.product-promo p {
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   GALLERY PAGE
+   ===================================== */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 60px 8%;
+}
+
+.gallery-item {
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    padding: 18px;
+    text-align: center;
+    color: #3B2F2F;
+}
+
+/* =====================================
+   FAQ PAGE
+   ===================================== */
+
+.faq-container {
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+.faq-item {
+    background: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-left: 5px solid #C9A227;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    transform: translateX(5px);
+}
+
+.faq-item h3 {
+    color: #C9A227;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.faq-item p {
+    color: #725F4D;
+}
+
+/* =====================================
+   CONTACT PAGE
+   ===================================== */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 60px 8%;
+}
+
+.contact-card {
+    background: #FFFFFF;
+    padding: 35px;
+    border-radius: 12px;
+    border-top: 4px solid #C9A227;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.contact-card h2 {
+    color: #C9A227;
+    margin-bottom: 20px;
+}
+
+.contact-card p {
+    color: #725F4D;
+    margin-bottom: 12px;
+}
+
+.contact-card a {
+    color: #B38B18;
+    font-weight: bold;
+}
+
+/* CONTACT FORM */
+.contact-card input,
+.contact-card textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0 15px;
+    border: 1px solid #D8C9AF;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-card textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-card button {
+    background: #C9A227;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-card button:hover {
+    background: #3B2F2F;
+}
+
+/* =====================================
+   FOOTER
+   ===================================== */
+
+footer {
+    background: #3B2F2F;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #E8DCC8;
+}
+
+footer a {
+    color: #C9A227;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+   ===================================== */
+
+@media screen and (max-width: 900px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .card-container,
+    .products-grid,
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .page-banner h1,
+    .products-banner h1 {
+        font-size: 30px;
+    }
+
+    .card-container,
+    .products-grid,
+    .gallery-grid,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section,
+    .shop-section {
+        padding: 45px 6%;
+    }
+
+    .about-section {
+        padding: 45px 6%;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .gallery-grid {
+        padding: 35px 6%;
+    }
+
+    .contact-container {
+        padding: 40px 6%;
+    }
+}
